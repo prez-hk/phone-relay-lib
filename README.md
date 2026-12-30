@@ -89,7 +89,7 @@ phone = PhoneRelay(
 phone.check_layers()          # 四层逐层体检：网络 / SSH / ADB / 短信
 phone.adb.start_app("com.ss.android.ugc.aweme")
 shot = phone.adb.capture_screen("screen.png")
-phone.adb.swipe_up(human=True)   # 真人节奏滑动
+phone.adb.swipe_up(human_paced=True)   # 真人节奏滑动
 code = phone.sms.wait_for_code(sender_hint="抖音", timeout=120)
 ```
 
